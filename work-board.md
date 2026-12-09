@@ -1,21 +1,14 @@
-# 12-Task Work Board
+# Work Board
+## Completed for Studio 01
+- [x] Choose game concept and title.
+- [x] Choose studio name and slogan.
+- [x] Define audience, platforms, and win condition.
+- [x] Plan Double Danger.
+- [x] Write three gameplay moments.
+- [x] Create a finished studio logo.
+- [x] Create finished pictures for all three gameplay moments.
 
-## Stage 1: Try the idea
-- [ ] Finalize game rules — Designer
-- [ ] Sketch the 12-island map — Artist
-- [ ] Design five random events — Designer
-
-## Stage 2: Make it
-- [ ] Create island environments — Artist
-- [ ] Plan multiplayer systems — Programmer
-- [ ] Design player movement — Programmer
-
-## Stage 3: Test it
-- [ ] Test island exploration — Tester
-- [ ] Test dual events — Tester
-- [ ] Balance combat and survival — Designer
-
-## Stage 4: Release it
-- [ ] Create a game trailer — Marketing
-- [ ] Prepare player support — Support
-- [ ] Organize release schedule — Project manager
+## Future work
+- [ ] Test whether 30 seconds is enough warning.
+- [ ] Balance the frequency and difficulty of overlapping events.
+- [ ] Develop more island and event concepts.

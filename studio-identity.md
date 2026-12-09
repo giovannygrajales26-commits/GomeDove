@@ -1,16 +1,14 @@
-# Studio Identity
+# Studio Identity — Stormbreak Games
+**Slogan:** “Survive What Comes Next.”
 
-## Three directions
-1. Abyss Forge Studios — Built for the Last Survivor.
-2. Stormbreak Games — Survive What Comes Next.
-3. Hollow Horizon Studios — The Ocean Hides Everything.
+The name fits a tropical survival game where storms, waves, and lightning are part of the danger. Use `images/stormbreak-games-logo.png` as the finished logo; it combines a tropical island, lightning, ocean waves, and bold lettering.
 
-## Final choice: Stormbreak Games
-Reason: The tropical island setting, storms and lightning fit the game's identity.
+## Brand colors
+- Deep navy — `#071B2B`
+- Ocean teal — `#00A6A6`
+- Storm orange — `#FF7A32`
+- Blood red — `#D92332`
+- Sand white — `#F4EBDD`
 
-Logo concept: Tropical island, lightning bolt and crashing waves.
-Colors:
-- Deep navy
-- Ocean teal
-- Storm orange
-- Sand white
+## Art direction
+Stylized 3D survival art, readable silhouettes, dramatic weather, bright tropical environments, and strong contrast during dangerous events.

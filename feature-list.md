@@ -1,20 +1,9 @@
-# Feature Priorities
-
-## Five must-have features
-1. Twelve-island map.
-2. Multiplayer.
-3. Island exploration.
-4. Random events with the Double Danger warning system.
-5. Last-player-standing rules.
-
-## Three later features
-1. Character customization.
-2. More island types.
-3. Ranked competitive mode.
-
-## Two cuts
-1. Huge open-world campaign.
-2. Player-owned pets and breeding.
-
-## Design decision
-Keep the first version focused on multiplayer island survival.
+# Feature List
+- 12-island world with different locations to explore.
+- Multiplayer survival competition.
+- Resource gathering to improve survival chances.
+- Player choices: explore, hide, avoid, team up, or fight.
+- Environmental events such as storms and tides.
+- **Double Danger:** two random events can overlap.
+- **30-second warning:** short preparation window before a Double Danger event.
+- Last-player-standing win condition.

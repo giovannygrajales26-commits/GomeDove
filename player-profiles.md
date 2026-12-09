@@ -1,16 +1,6 @@
 # Player Profiles
+**Audience:** Teens ages 13–17 who enjoy multiplayer survival, exploration, competition, and quick decisions.
 
-## Player 1: The Competitor
-Age: 16
-Likes: Fortnite, competition and exciting fights.
-Needs: Fast matches, rewards and challenging opponents.
-
-## Player 2: The Explorer
-Age: 15
-Likes: Exploration, mysteries and horror games.
-Needs: Interesting islands, secrets and unexpected events.
-
-## Main audience
-Teens aged 13–17.
-## Target platforms
-PC, console and mobile.
+- **The Explorer:** enjoys discovering locations, collecting supplies, and learning the map.
+- **The Competitor:** enjoys player encounters and taking risks to gain an advantage.
+- **The Strategist:** watches warnings and plans routes around hazards; Double Danger rewards preparation.

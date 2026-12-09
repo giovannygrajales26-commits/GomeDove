@@ -1,26 +1,16 @@
-# Game Idea Sheet: Deadly Tides
+# Game Plan — Deadly Tides
+Deadly Tides is a multiplayer island survival game. Players land in a dangerous island region, search for supplies, explore different locations, and compete to be the last player standing.
 
-## Core idea
-Twelve small islands. Players start with their own island but can travel to others.
+## Main gameplay loop
+1. Arrive on an island and choose where to go.
+2. Search for useful supplies and equipment.
+3. Decide whether to explore, hide, team up, or confront another player.
+4. React to changing island hazards.
+5. Survive until only one player remains.
 
-## Gameplay
-1. Spawn on an island.
-2. Collect resources.
-3. Explore other islands.
-4. Survive random events.
-5. Fight opponents.
-6. Become the last survivor.
+The world features 12 islands with beaches, jungle paths, cliffs, and low coastal areas.
 
-## Win condition
-Be the last player alive.
+## Signature mechanic: Double Danger
+Two random events can overlap. A 30-second warning gives players time to react. For example, Blood Moon and Rising Tide can happen together, forcing players to avoid a creature and move away from flooding low ground.
 
-## Special mechanic: Double Danger
-Two random events can happen together.
-Players receive a warning 30 seconds beforehand.
-The screen explains both dangers and gives players time to prepare.
-
-Example: Blood Moon + Rising Tide.
-A creature appears while low areas flood.
-
-## Replay value
-Different events, island conditions, supplies and player strategies.
+**Win condition:** Be the last player standing.
