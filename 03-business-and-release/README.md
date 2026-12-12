@@ -38,6 +38,4 @@ Community and Privacy
 
 Future Updates
 
-Rubric Checklist
-
 Important: Deadly Tides is a school-project concept, not a released or playable game. Any generated gameplay-style video must display: "AI gameplay concept — not a playable game."
